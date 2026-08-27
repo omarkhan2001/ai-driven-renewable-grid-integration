@@ -1,0 +1,7 @@
+Metric,Value
+Load Forecast MAE (MW),2.85
+Solar Forecast MAE (MW),4.7
+Total 24h Operating Cost,3710.84
+Peak Hour,23:00
+Peak Load (MW),14.49
+Transformer Loading at Peak (%),38.3
