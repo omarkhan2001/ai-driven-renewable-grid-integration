@@ -11,6 +11,8 @@ for day in range(5):
     dispatch = run_optimization(forecast)
     loading = check_substation(dispatch)
 
-    results.append({'day': day, 'forecast_mw': forecast, 'loading_pct': loading})
+    results.append({    "day": day + 1,
+    "forecast_mw": round(float(max(forecast["load"])), 2),
+    "loading_pct": round(float(loading), 2)})
 
 pd.DataFrame(results).to_csv('results/5day_results.csv', index=False)
