@@ -773,7 +773,10 @@ The project provides a foundation for further investigation into renewable energ
 
 ---
 
-## 17. Credits and Attribution
+## 17. Dashboard Concept (Illustrative)
+![Dashboard Concept](dashboard/renewable_grid_dashboard_concept.gif)
+
+## 18. Credits and Attribution
 
 **Original capstone implementation:** Muhammad Shahzaib — B.E. Electrical Engineering (Power Systems), Air University.
 
